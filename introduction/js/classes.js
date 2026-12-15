@@ -3,15 +3,14 @@ class Car {
   constructor(name, year) {
     this.name = name;
     this.year = year;
+
   }
-  age(x) {
-    return x - this.year;
+  age() {
+    const date = new Date();
+    return date.getFullYear() - this.year;
   }
 }
 
-const date = new Date();
-let year = date.getFullYear();
-
-const myCar = new Car("Ford", 2014);
-document.getElementById("demo3").innerHTML=
-"My car is " + myCar.age(year) + " years old.";
+const myCar = new Car("Ford", 2018);
+document.getElementById("demo").innerHTML =
+"My car is " + myCar.age() + " years old.";
